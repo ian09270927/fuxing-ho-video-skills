@@ -1,0 +1,18 @@
+{
+  "id": "fuxing-ho",
+  "name": "Fuxing Master Ho",
+  "nameZh": "福星何大師",
+  "description": "Royal blue and gold, practical Traditional Chinese teaching.",
+  "descriptionZh": "寶藍金與清楚圖解，重視理解並實作",
+  "bestFor": [
+    "AI 實作教學",
+    "課程介紹",
+    "觀念圖解"
+  ],
+  "preview": {
+    "shell": "#081C3D",
+    "surface": "#123B79",
+    "text": "#F7F8FA",
+    "accent": "#D5AB58"
+  }
+}

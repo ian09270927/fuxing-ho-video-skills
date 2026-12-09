@@ -1,0 +1,4 @@
+interface:
+  display_name: "福星何大師教學演示"
+  short_description: "以繁體中文品牌規範將主題製作為清楚易懂且可修改的教學網頁演示"
+  default_prompt: "使用 $fuxing-ho-web-video，把我的素材做成清楚易懂的作品。"

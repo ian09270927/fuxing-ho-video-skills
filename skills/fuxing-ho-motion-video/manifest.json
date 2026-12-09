@@ -1,0 +1,15 @@
+{
+  "name": "fuxing-ho-motion-video",
+  "version": "0.1.0",
+  "description": "繁中品牌程式動畫，交付 MP4 與工程",
+  "homepage": "https://github.com/ian09270927/fuxing-ho-video-skills",
+  "upstream": {
+    "repository": "ConardLi/garden-skills",
+    "commit": "f2d7adeaf53dcce3d0eb19cbffe8c04f4c636c2a"
+  },
+  "compat": [
+    "codex-cli",
+    "claude-code",
+    "cursor"
+  ]
+}

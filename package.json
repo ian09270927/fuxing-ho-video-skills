@@ -1,0 +1,10 @@
+{
+  "name": "fuxing-ho-video-skills",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node scripts/validate.mjs",
+    "test": "node --test test/packaging.test.mjs test/fs-compat.test.mjs"
+  }
+}

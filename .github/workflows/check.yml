@@ -1,0 +1,31 @@
+name: Package and core rendering
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  package:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: node scripts/validate.mjs
+      - run: node --test test/packaging.test.mjs test/fs-compat.test.mjs
+  core-render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - run: npm ci
+        working-directory: skills/fuxing-ho-motion-video/scripts
+      - run: npx playwright install --with-deps chromium
+        working-directory: skills/fuxing-ho-motion-video/scripts
+      - run: node --test test/render-context.test.mjs test/starter.test.mjs
+        working-directory: skills/fuxing-ho-motion-video/scripts

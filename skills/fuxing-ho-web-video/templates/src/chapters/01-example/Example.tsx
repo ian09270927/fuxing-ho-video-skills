@@ -1,0 +1,5 @@
+import {MaskReveal} from "../../components/MaskReveal";
+import type {ChapterStepProps} from "../../registry/types";
+import "./Example.css";
+const steps=[{title:"看得懂。做得到。",body:"先讓觀眾理解一件事，再帶他完成一件作品。",tag:"福星何大師｜AI 實作教學"},{title:"把想法變成可見的步驟",body:"主題 → 畫面 → 動作 → 說明。每次推進都有新的理解。",tag:"從內容到畫面"},{title:"現在，換成你的教材",body:"保留章節結構，換掉文字和案例，開始建立自己的教學。",tag:"一起實作"}];
+export default function ExampleChapter({step}:ChapterStepProps){const item=steps[step]??steps[2];return <div className="ex-scene scene-pad"><header className="masthead"><span className="brand">福星何大師</span><span className="issue">{String(step+1).padStart(2,"0")} / 03</span></header><hr className="rule"/><div className="ex-cover-body"><div className="kicker">{item.tag}</div><h1 style={{fontSize:100,lineHeight:1.3,maxWidth:1500}}><MaskReveal key={step} show duration={900}>{item.title}</MaskReveal></h1><p style={{fontSize:36,lineHeight:1.7,color:"var(--text-mute)",maxWidth:1400}}>{item.body}</p><div className="label-mono" style={{marginTop:70,color:"var(--accent)"}}>點擊畫面或按方向鍵繼續</div></div></div>}
